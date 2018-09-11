@@ -47,6 +47,7 @@ Ajakava
 * [Otsingumootoritele optimeerimine (3p)](https://courses.cs.ut.ee/2018/vl/fall/Main/SOA)
 * [Automaatteavitus (1p) ](https://courses.cs.ut.ee/2018/vl/fall/Main/Automaatteavitus)
 * [Külastajate statistika kogumine (6p)](https://courses.cs.ut.ee/2018/vl/fall/Main/KylastajateStatistikaKogumine)
+* [CDN failide test (1p)](https://courses.cs.ut.ee/2018/vl/fall/Main/CDN)
 ...
 
 **5. Etapp (4,8p)**
