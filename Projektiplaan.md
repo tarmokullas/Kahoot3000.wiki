@@ -63,3 +63,7 @@ Proovime jagada ülesandeid üksteise vahel ühtlaselt, et kõik saaksid tegeled
 
 ...
 
+Võtete eest punktid kokku: 75,2p
+
+Plaanitavad punktid kokku: 75,2p (võtted) + 5p (funktsionaalsus) + 70p (jooksvalt kontrollitavad) = 150,2p
+
