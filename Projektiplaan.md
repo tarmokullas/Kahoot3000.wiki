@@ -33,25 +33,25 @@ Ajakava
 * [Agregeeritud andmete esitamine (1,4p)](https://courses.cs.ut.ee/2018/vl/fall/Main/Andmebaas)
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1,4p)
 
-**3. Etapp**
+**3. Etapp (16,8p)**
 
 * [Leheosade hilisem laadimine (1,2p)](https://courses.cs.ut.ee/2018/vl/fall/Main/LeheosadeHilisemLaadimine)
 * Mitmekeelne kasutajaliides (3,6p)
 * Interaktiivne ehk rakendusesisene abiinfo (1,2p)
 * [Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3,6p](https://courses.cs.ut.ee/2018/vl/fall/Main/Offline)
-* ...
+* [Pangalingi kasutamine (3,6p)](https://courses.cs.ut.ee/2018/vl/fall/Main/Testid)
+* [Autentimine (FB, Google, ...) (3,6p)](https://courses.cs.ut.ee/2018/vl/fall/Main/Autentimine)
 
 
-**4. Etapp**
-
+**4. Etapp (10p)** 
+* [Otsingumootoritele optimeerimine (3p)](https://courses.cs.ut.ee/2018/vl/fall/Main/SOA)
+* [Automaatteavitus (1p) ](https://courses.cs.ut.ee/2018/vl/fall/Main/Automaatteavitus)
+* [Külastajate statistika kogumine (6p)](https://courses.cs.ut.ee/2018/vl/fall/Main/KylastajateStatistikaKogumine)
 ...
 
-
-
-
-**5. Etapp**
-
-...
+**5. Etapp (4,8p)**
+* [Autentimine (Id-kaart või Smart ID) (4,8p)](https://courses.cs.ut.ee/2018/vl/fall/Main/Autentimine)
+* Varuaeg ootamatuste jaoks
 
 **6. Etapp (18p)**
 * [Päringute arvu ja mahu piiramine (6p)](https://courses.cs.ut.ee/2018/vl/fall/Main/Optimeerimine)
