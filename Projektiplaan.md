@@ -19,7 +19,7 @@ Proovime jagada ülesandeid üksteise vahel ühtlaselt, et kõik saaksid tegeled
 
 # Etapid
 
-Ajakava
+[Ajakava](https://docs.google.com/spreadsheets/d/1_72MAWrjK8aZOtGONKryH2yIhgrCJycLNMBHIAVBtyI/edit?usp=sharing)
 
 **1. Etapp (9p)**
 * [Koodirepositoorium (1p)](https://courses.cs.ut.ee/2018/vl/fall/Main/Koodirepositoorium)
