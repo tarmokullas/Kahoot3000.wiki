@@ -1,29 +1,64 @@
-## Projetki nimetus
+# Projetki nimetus
 
 Kahoot (Muutub projekti käigus, kui tuleme millegi originaalsema peale)
 
-## Kasutatavad keeled
+# Tehnoloogiad ja keeled
 
-Kliendipoolne osa: HTML, CSS, Java
+* HTML
+* CSS
+* Javascript
+* Java
+* SpringBoot
+* SQL
 
-Serveripoolne osa: PHP, SQL
-
-## Meeskond ja rollide jagamine
+# Meeskond ja tööjaotus
 
 Liikmed: Tarmo Kullas, Taavi Reisenbuk, Sergei Eensalu
 
 Proovime jagada ülesandeid üksteise vahel ühtlaselt, et kõik saaksid tegeleda erinevate teemadega ja tekiks arusaam tervikliku süsteemi toimimisest. Projektil puudub otsene juht. Küll aga on Taavi seninene kogemuste pagas veebiarenduse alal suurim ja seetõttu loodame, et probleemide korral oskab ta teisi õigele rajale suunata. 
 
-## Eeldatav ajakava
+# Etapid
 
-link
+Ajakava
 
-## Etapid
+**1. Etapp (9p)**
+* [Koodirepositoorium (1p)](https://courses.cs.ut.ee/2018/vl/fall/Main/Koodirepositoorium)
+* [Prototüüp (3p)](https://courses.cs.ut.ee/2018/vl/fall/Main/Protot%C3%BC%C3%BCp)
+* [Projektiplaan (5p)](https://courses.cs.ut.ee/2018/vl/fall/Main/Projektiplaan)
 
-1. Etapp
-2. Etapp
-3. Etapp
-4. Etapp
-5. Etapp
-6. Etapp
-7. Etapp
+**2. Etapp (10,6)**
+* [Rakenduse ülesseadmine testkeskkonda (5p)](https://courses.cs.ut.ee/2018/vl/fall/Main/Testkeskkond)
+* [Andmete salvestamine andmebaasi (1,4p) ](https://courses.cs.ut.ee/2018/vl/fall/Main/Andmebaas) 
+* [Andmebaasi andmete esitamine (1,4p) ](https://courses.cs.ut.ee/2018/vl/fall/Main/Andmebaas) 
+* [Agregeeritud andmete esitamine (1,4p)](https://courses.cs.ut.ee/2018/vl/fall/Main/Andmebaas)
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1,4p)
+
+**3. Etapp**
+
+* [Leheosade hilisem laadimine (1,2p)](https://courses.cs.ut.ee/2018/vl/fall/Main/LeheosadeHilisemLaadimine)
+* Mitmekeelne kasutajaliides (3,6p)
+* Interaktiivne ehk rakendusesisene abiinfo (1,2p)
+* [Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3,6p](https://courses.cs.ut.ee/2018/vl/fall/Main/Offline)
+* ...
+
+
+**4. Etapp**
+
+...
+
+
+
+
+**5. Etapp**
+
+...
+
+**6. Etapp (18p)**
+* [Päringute arvu ja mahu piiramine (6p)](https://courses.cs.ut.ee/2018/vl/fall/Main/Optimeerimine)
+* [Automaattestid (6p)](https://courses.cs.ut.ee/2018/vl/fall/Main/Testid) 
+* [Jõudlustestid (6p)](https://courses.cs.ut.ee/2018/vl/fall/Main/Testid)
+
+**7. Etapp**
+
+...
+
