@@ -6,7 +6,7 @@ Kahoot (Muutub projekti käigus, kui tuleme millegi originaalsema peale)
 
 * HTML
 * CSS
-* Javascript
+* JavaScript
 * Java
 * SpringBoot
 * SQL
