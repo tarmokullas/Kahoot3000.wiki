@@ -1,1 +1,3 @@
 Rohkem infot peatselt...
+
+Projektiplaani leiab kõrvalt ribalt.
