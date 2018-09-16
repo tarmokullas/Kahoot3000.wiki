@@ -1,6 +1,6 @@
 # Projekti nimetus
 
-Kahoot (Muutub projekti käigus, kui tuleme millegi originaalsema peale)
+QuestionMark
 
 # Tehnoloogiad ja keeled
 
