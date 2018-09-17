@@ -15,7 +15,7 @@ QuestionMark
 
 Liikmed: Tarmo Kullas, Taavi Reisenbuk, Sergei Eensalu
 
-Proovime jagada ülesandeid üksteise vahel ühtlaselt, et kõik saaksid tegeleda erinevate teemadega ja tekiks arusaam tervikliku süsteemi toimimisest. Projektil puudub otsene juht. Küll aga on Taavi seninene kogemuste pagas veebiarenduse alal suurim ja seetõttu loodame, et probleemide korral oskab ta teisi õigele rajale suunata. 
+Proovime jagada ülesandeid üksteise vahel ühtlaselt, et kõik saaksid tegeleda erinevate teemadega ja tekiks arusaam tervikliku süsteemi toimimisest. Projektil puudub otsene juht. Küll aga on Taavi senine kogemuste pagas veebiarenduse alal suurim ja seetõttu loodame, et probleemide korral oskab ta teisi õigele rajale suunata. 
 
 # Etapid
 
