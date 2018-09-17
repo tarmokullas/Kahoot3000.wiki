@@ -2,6 +2,10 @@
 
 QuestionMark
 
+# Mis see on?
+
+Tegu on veebipõhise viktoriinikeskkonnaga, mille märksõnadeks on lihtsus, kasutajamugavus ja kiire ülesseadmine. 
+
 # Tehnoloogiad ja keeled
 
 * HTML
