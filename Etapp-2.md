@@ -2,6 +2,8 @@ Teiseks etapiks sai üks rakenduse prototüüpidest üles laetud ka testkeskkond
 
 [Sellele saab ligi siit](https://ut-questionmark.herokuapp.com/)
 
+Versioonikoodiks on 0.2, millega see on ka tagitud.
+
 Olemas on ka ühendus andmebaasiga, kuid hetkel on see vaid demonstratsiooniks - edaspidi kavatseme kasutada ThymeLeafi sisseehitatud funktsioone.
 
 # Mida tegime (täpsemalt)
@@ -17,5 +19,6 @@ Olemas on ka ühendus andmebaasiga, kuid hetkel on see vaid demonstratsiooniks -
 * Ühendasime projekti ThymeLeafi kaudu andmebaasiga, katsetades ühenduse loomist nii ise käsklusi kirjutades kui ka sisse ehitatud viisidel.
 
 * Ühendasime projekti Heroku testkeskkonnaga, millel saab hetkel testida andmebaasiga ühilduvust. Käivitatud käsklused leiab klassist TestDatabaseController.
+
 
 
