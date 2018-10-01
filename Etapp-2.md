@@ -2,7 +2,7 @@ Teiseks etapiks sai üks rakenduse prototüüpidest üles laetud ka testkeskkond
 
 [Sellele saab ligi siit](https://ut-questionmark.herokuapp.com/)
 
-Kahjuks ei ole see veel andmebaasiga ühilduv (erinevalt kohalikest versioonidest), kuid järgmiseks etapiks õnnestub kindlasti kohaliku masina peal töötavat korrata ka seal.
+Olemas on ka ühendus andmebaasiga, kuid hetkel on see vaid demonstratsiooniks - edaspidi kavatseme kasutada ThymeLeafi sisseehitatud funktsioone.
 
 # Mida tegime (täpsemalt)
 
@@ -12,10 +12,10 @@ Kahjuks ei ole see veel andmebaasiga ühilduv (erinevalt kohalikest versioonides
 
 * Õppisime ThymeLeafi kasutama
 
-* Installeerisime PostgreSQLi, samuti lisasime projektiks vaja minevad tabelid koos vaja minevate foreign keydega (praegu töötab ainult Taavi arvutis)
+* Installeerisime PostgreSQLi, samuti lisasime projektiks vaja minevad tabelid koos vaja minevate foreign keydega.
 
-* Ühendasime projekti ThymeLeafi kaudu andmebaasiga, katsetades ühenduse loomist nii ise käsklusi kirjutades kui ka sisse ehitatud viisidel
+* Ühendasime projekti ThymeLeafi kaudu andmebaasiga, katsetades ühenduse loomist nii ise käsklusi kirjutades kui ka sisse ehitatud viisidel.
 
-* Ühendasime projekti Heroku testkeskkonnaga, millel on samuti veel andmebaasiühendus täielikult lõpetamata
+* Ühendasime projekti Heroku testkeskkonnaga, millel saab hetkel testida andmebaasiga ühilduvust. Käivitatud käsklused leiab klassist TestDatabaseController.
 
 
