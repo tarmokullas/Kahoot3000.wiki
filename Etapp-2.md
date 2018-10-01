@@ -8,7 +8,7 @@ Kahjuks ei ole see veel andmebaasiga ühilduv (erinevalt kohalikest versioonides
 
 * Kirjutasime HTML templated enamikele vaja minevatele saidi osadele
 
-* Lisasime algelise CSSi, et oleks mille pealt disainiga alustada
+* Lisasime algelise CSSi, et oleks mille pealt disainiga alustada. Tutvusime tänapäeva disainistandarditega, nt flexbox ja pikslite ühikuna mitte kasutamine.
 
 * Õppisime ThymeLeafi kasutama
 
