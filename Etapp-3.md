@@ -1,0 +1,1 @@
+Selleks etapiks valmis kasutaja sisselogimine ja registreerimine. Nii selle kui ka üldisemalt andmebaasiühenduste turvalisemaks tegemine on hetkel järgmiseks prioriteediks. 
