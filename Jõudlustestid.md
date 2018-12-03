@@ -9,11 +9,11 @@ Stsenaarium
 
 ###  Jmeter-i Summary Report
 
-![](https://ibb.co/bXSCPvg)
+<a href="https://ibb.co/bXSCPvg"><img src="https://i.ibb.co/ZxnFVg6/tesst1.png" alt="tesst1" border="0"></a>
 
 ###  Jmeter-i Response Time Grapth
 
-![](https://ibb.co/pvbMJdW)
+
 <a href="https://ibb.co/pvbMJdW"><img src="https://i.ibb.co/RpYszch/j-udlustest.png" alt="j-udlustest" border="0"></a>
 
 ## Analüüs
