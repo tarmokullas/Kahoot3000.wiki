@@ -14,7 +14,7 @@ Stsenaarium
 ###  Jmeter-i Response Time Grapth
 
 ![](https://ibb.co/pvbMJdW)
-
+<a href="https://ibb.co/pvbMJdW"><img src="https://i.ibb.co/RpYszch/j-udlustest.png" alt="j-udlustest" border="0"></a>
 
 ## Analüüs
 
