@@ -1,12 +1,19 @@
 # Optimeerimisele eelnev seis
 
 QTY	SIZE#	TYPE	URL	COMMENTS
+
 1	5762	CSS	http://ut-questionmark.herokuapp.com/css/style.css	Header size = 452 bytes 
+
 1	2634	CSS IMG	ut-questionmark.herokuapp.com ... tity/sign-in/g-normal.png	Header size = 932 bytes  
+
 1	2634	SCRIPT	ut-questionmark.herokuapp.com ... ipt/header_highlighter.js	Header size = 932 bytes 
+
 1	1429	HTML	http://ut-questionmark.herokuapp.com	Header size = 384 bytes 
+
 1	1428	CSS IMG	s3-us-west-2.amazonaws.com ... .io/14082/icon_google.png	Header size = 389 bytes  
+
 1	1164	CSS IMG	s3-us-west-2.amazonaws.com ... o/14082/icon_facebook.png	Header size = 389 bytes  
+
 6 ^	15051*	 	Total (^unique objects)
 
 Maximum critical path latency: 370 ms
@@ -38,12 +45,19 @@ Otsus: Võetakse kasutusele, kuna nii mõnedki CSSi omadused on hetkel kasutud v
 # Optimiseerimisele järgnev seis:
 
 QTY	SIZE#	TYPE	URL	COMMENTS
+
 1	1811	CSS	http://ut-questionmark.herokuapp.com/css/style.css	Header size = 459 bytes 
+
 1	1428	CSS IMG	s3-us-west-2.amazonaws.com ... .io/14082/icon_google.png	Header size = 389 bytes  
+
 1	1164	CSS IMG	s3-us-west-2.amazonaws.com ... o/14082/icon_facebook.png	Header size = 389 bytes  
+
 1	765	CSS IMG	ut-questionmark.herokuapp.com ... tity/sign-in/g-normal.png	Header size = 871 bytes  
+
 1	765	SCRIPT	ut-questionmark.herokuapp.com ... ipt/header_highlighter.js	Header size = 871 bytes 
+
 1	481	HTML	http://ut-questionmark.herokuapp.com	Header size = 431 bytes 
+
 6 ^	6414*	 	Total (^unique objects)
 
 Maximum critical path latency: 280 ms
